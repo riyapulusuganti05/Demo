@@ -54,6 +54,7 @@ jobs:
             [ {      "name": "app-devops.jar", "version": "1.${{
             github.run_number }}", "semanticVersion": "1.${{ github.run_number
             }}.0", "repositoryName": "${{ github.repository }}" } ]
+            
   registerPackage:
     name: registerPackage
     needs: registerArtifact
