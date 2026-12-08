@@ -38,6 +38,7 @@ jobs:
   #         job-name: Test
   #         context-github: '${{ toJSON(github) }}'
   #         xml-report-filename: target/surefire-reports/*.xml
+  
   registerArtifact:
     name: Register Artifact
     needs: build
