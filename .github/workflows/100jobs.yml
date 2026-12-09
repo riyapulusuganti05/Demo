@@ -2,7 +2,7 @@
 # With per_page=100 the run-jobs API returns one page; with per_page=30 it returns four.
 # Each job needs the previous one, so the run also exercises upstream-job resolution
 # in DevOpsGitHubIntegrationHandler.populateUpstreamInformation().
-name: DEF0973274 per_page test (100 sequential jobs)
+name: 100 Sequential Jobs
 
 on:
   workflow_dispatch:
