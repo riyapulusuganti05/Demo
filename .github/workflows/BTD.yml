@@ -5,6 +5,8 @@ on:
     branches:
       - main
       - test
+    tags:
+      - v*
 jobs:
   build:
     name: Build
